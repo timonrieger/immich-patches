@@ -1,0 +1,30 @@
+---
+ immich-app/.env               | 2 +-
+ immich-app/docker-compose.yml | 1 +
+ 2 files changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/immich-app/.env b/immich-app/.env
+index bb82b72a6..422a5ea14 100644
+--- a/immich-app/.env
++++ b/immich-app/.env
+@@ -4,7 +4,7 @@
+ UPLOAD_LOCATION=./library
+ 
+ # The location where your database files are stored. Network shares are not supported for the database
+-DB_DATA_LOCATION=./postgres
++DB_DATA_LOCATION=pqdata
+ 
+ # To set a timezone, uncomment the next line and change Etc/UTC to a TZ identifier from this list: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List
+ # TZ=Etc/UTC
+diff --git a/immich-app/docker-compose.yml b/immich-app/docker-compose.yml
+index f5dfb1233..f81cb791f 100644
+--- a/immich-app/docker-compose.yml
++++ b/immich-app/docker-compose.yml
+@@ -72,3 +72,4 @@ services:
+ 
+ volumes:
+   model-cache:
++  pgdata:
+-- 
+2.50.1 (Apple Git-155)
+
