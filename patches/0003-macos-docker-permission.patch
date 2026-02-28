@@ -7,7 +7,7 @@ diff --git a/immich-app/.env b/immich-app/.env
 index bb82b72a6..422a5ea14 100644
 --- a/immich-app/.env
 +++ b/immich-app/.env
-@@ -4,7 +4,7 @@
+@@ -7,7 +7,7 @@
  UPLOAD_LOCATION=./library
  
  # The location where your database files are stored. Network shares are not supported for the database
@@ -20,7 +20,7 @@ diff --git a/immich-app/docker-compose.yml b/immich-app/docker-compose.yml
 index f5dfb1233..f81cb791f 100644
 --- a/immich-app/docker-compose.yml
 +++ b/immich-app/docker-compose.yml
-@@ -72,3 +72,4 @@ services:
+@@ -75,3 +75,4 @@ services:
  
  volumes:
    model-cache:
